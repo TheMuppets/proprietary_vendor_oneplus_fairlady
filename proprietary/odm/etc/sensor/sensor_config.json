@@ -198,6 +198,14 @@
                     "ps0_offset_lp": 0,
                     "ps0_distance_1cm_delta": 110
                 }
+            },
+            "qti.sensor.free_fall":{
+                "type":33171009,
+                "support":"true",
+                "module":"module_ignore",
+                "module_ignore":{
+                    "mode":"virtual_sensor"
+                }
             }
         }
     }

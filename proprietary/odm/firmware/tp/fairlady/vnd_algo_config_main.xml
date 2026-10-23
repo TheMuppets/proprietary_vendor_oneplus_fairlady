@@ -509,6 +509,7 @@
 				<value>95</value>
 				<range>0,1000</range>
 			</param>
+
 			<param name="lineCountThd" type="u32" hint="">
 				<value>2</value>
 				<range>0,10</range>

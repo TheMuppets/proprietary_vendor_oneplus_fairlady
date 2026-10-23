@@ -149,6 +149,8 @@
         <codec codec_format="CODEC_TYPE_AAC" codec_type="enc|dec" codec_library="lib_bt_bundle.so" />
         <codec codec_format="CODEC_TYPE_SBC" codec_type="enc|dec" codec_library="lib_bt_bundle.so" />
         <codec codec_format="CODEC_TYPE_LDAC" codec_type="enc" codec_library="lib_bt_bundle.so" />
+        <!-- Wenzheng.Quan@MULTIMEDIA.AUDIOSERVER.FRAMEWORKS, 2025/4/21, Add for a2dp offload LHDCV5 for qcom -->
+        <codec codec_format="CODEC_TYPE_LHDC" codec_type="enc" codec_library="lib_bt_bundle.so" />
         <codec codec_format="CODEC_TYPE_APTX" codec_type="enc" codec_library="lib_bt_aptx.so" />
         <codec codec_format="CODEC_TYPE_APTX_HD" codec_type="enc" codec_library="lib_bt_aptx.so" />
         <codec codec_format="CODEC_TYPE_APTX_AD" codec_type="enc" codec_library="lib_bt_aptx.so" />
@@ -2261,8 +2263,10 @@
                 <param enable_lpi_ec="true" />
                 <!-- Property for extended detection payload, disabled by default -->
                 <!-- OEM can enable this by adding properties defined in SoundTriggerUtils.h-->
-                <!-- Breeno support detection_property_list="0x10005"-->
-                <param detection_property_list="0x10005" />
+                <!-- Breeno support detection_property_list="0x10005"|"0x10006" -->
+                <!-- 0x10005: breeno wakeup custom payload v1 -->
+                <!-- 0x10006: breeno wakeup custom payload v2 -->
+                <param detection_property_list="0x10006" />
                 <!-- Profile specific data which the algorithm can support -->
                 <param capture_keyword="2000" /> <!-- Default history buffer length -->
                 <param client_capture_read_delay="2000" /> <!-- reserved buffer duration for rt data -->

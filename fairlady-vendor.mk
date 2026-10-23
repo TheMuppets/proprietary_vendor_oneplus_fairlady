@@ -6,6 +6,8 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/oneplus/fairlady
 
 PRODUCT_COPY_FILES += \
+    vendor/oneplus/fairlady/proprietary/odm/etc/AIMotion/q_384_192_l1_p0_t0_genshin.bin:$(TARGET_COPY_OUT_ODM)/etc/AIMotion/q_384_192_l1_p0_t0_genshin.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/AIMotion/q_384_192_l2_p0_t0_genshin.bin:$(TARGET_COPY_OUT_ODM)/etc/AIMotion/q_384_192_l2_p0_t0_genshin.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/PanelChaplin/AA616_P_7_A0020_dsc_cmd_mode_panel_1_100nit.odf:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/AA616_P_7_A0020_dsc_cmd_mode_panel_1_100nit.odf \
     vendor/oneplus/fairlady/proprietary/odm/etc/PanelChaplin/AA616_P_7_A0020_dsc_cmd_mode_panel_1_2nit.odf:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/AA616_P_7_A0020_dsc_cmd_mode_panel_1_2nit.odf \
     vendor/oneplus/fairlady/proprietary/odm/etc/PanelChaplin/AA616_P_7_A0020_dsc_cmd_mode_panel_1_max.odf:$(TARGET_COPY_OUT_ODM)/etc/PanelChaplin/AA616_P_7_A0020_dsc_cmd_mode_panel_1_max.odf \
@@ -131,17 +133,22 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Align_occlusion.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Align_occlusion.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Align_occlusion_snap.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Align_occlusion_snap.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Attribute_Face_RGB.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Attribute_Face_RGB.model \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Detect_AllAnimalBodyFaceEye_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_AllAnimalBodyFaceEye_Gray.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Detect_AnimalBodyFaceEye_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_AnimalBodyFaceEye_Gray.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Detect_BodyHead_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_BodyHead_Gray.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Detect_CommonFace_BGR.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_CommonFace_BGR.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Detect_CommonFace_BGR_PZ.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_CommonFace_BGR_PZ.model \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Detect_Head_BGR.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_Head_BGR.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Front_Align_occlusion.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Front_Align_occlusion.model \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Refine_Head.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_Head.model \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Refine_RectQuality_AllAnimalBodyFaceEye_BGR.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_RectQuality_AllAnimalBodyFaceEye_BGR.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye_BGR.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye_BGR.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Refine_RectQuality_HumanBodyFaceEye_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_RectQuality_HumanBodyFaceEye_Gray.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Track_AnimalsBodyFaceEye_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_AnimalsBodyFaceEye_Gray.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Track_FaceRect20cls.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_FaceRect20cls.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Track_FaceRect20cls_snap.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_FaceRect20cls_snap.model \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Track_Head_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_Head_Gray.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/Vega_Track_HumanBody_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_HumanBody_Gray.model \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/aiboost_qnn_htp2.7.2_16382673562495086299.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/aiboost_qnn_htp2.7.2_16382673562495086299.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/aiboost_qnn_htp2.7.2_828413902960689361.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/aiboost_qnn_htp2.7.2_828413902960689361.bin \
@@ -271,7 +278,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/capture_bokeh_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_bokeh_params.json \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/capture_lutportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_lutportrait_params.json \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/capture_neonportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_neonportrait_params.json \
-    vendor/oneplus/fairlady/proprietary/odm/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/cfr_bin/CFR_fairladyExmain.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_fairladyExmain.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/cfr_bin/CFR_fairladyExtele.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_fairladyExtele.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/cfr_bin/CFR_fairladymain.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_fairladymain.bin \
@@ -700,6 +706,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/media_profiles.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/media_profiles.xml \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/800t_blues.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/800t_blues.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/800t_hdr.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/800t_hdr.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/800t_master.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/800t_master.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/800t_sdr.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/800t_sdr.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/ByYo3If:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/ByYo3If \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/Cold.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/Cold.cube.rgb.bin \
@@ -746,9 +753,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji-cc-low.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji-cc-low.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji-eterna-v2.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji-eterna-v2.cube.rgb.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji-nc.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji-nc.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji-nc_master.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji-nc_master.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji-proNegHi.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji-proNegHi.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji-proNegHi_master.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji-proNegHi_master.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji.cube.rgb.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji_cc.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji_cc.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/fuji_cc_master.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/fuji_cc_master.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/gourmet.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gourmet.cube.rgb.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/gr.bw.rgba.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gr.bw.rgba.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/gr.hi.bw.rgba.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gr.hi.bw.rgba.bin \
@@ -768,6 +778,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/gt-old-times.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gt-old-times.cube.rgb.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/gt-quietly-ele.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gt-quietly-ele.cube.rgb.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/gt-steaming.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gt-steaming.cube.rgb.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/hu_po.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/hu_po.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/interstellar_space.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/interstellar_space.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/island.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/island.cube.rgb.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/jw_sun.CUBE.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/jw_sun.CUBE.rgb.bin \
@@ -796,6 +807,15 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/portra400_normal.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/portra400_normal.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/portra400_sdr_gen_a_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/portra400_sdr_gen_a_1.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/portra400_sdr_gen_d_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/portra400_sdr_gen_d_1.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_hdr_master_a_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_hdr_master_a_1.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_hdr_master_d_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_hdr_master_d_1.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_hdr_normal_a_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_hdr_normal_a_1.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_hdr_normal_d_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_hdr_normal_d_1.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_master.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_master.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_normal.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_normal.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_sdr_gen_a_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_sdr_gen_a_1.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/positive_sdr_gen_d_1.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/positive_sdr_gen_d_1.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/qing_tou.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/qing_tou.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/rJ5g5vPWG:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/rJ5g5vPWG \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/red-red.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/red-red.cube.rgb.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/meishe_lut/sky-blue.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/sky-blue.cube.rgb.bin \
@@ -860,6 +880,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_MLFT_Post_Tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Tele.json \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_MLFT_Post_Ultra_Tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Ultra_Tele.json \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_MLFT_Post_Wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Wide.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_dehaze.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_dehaze.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_facelut_aiccm_main.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_main.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_facelut_aiccm_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_tele.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_facelut_aiccm_wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_wide.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_facelut_main.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_main.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_facelut_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_tele.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_facelut_ultra_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_ultra_tele.json \
+    vendor/oneplus/fairlady/proprietary/odm/etc/camera/video_facelut_wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_wide.json \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/wide_inv_padding_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/wide_inv_padding_mapxy_33x25.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/camera/wide_padding_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/wide_padding_mapxy_33x25.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/display/qdcm_calib_data_AA616_P_7_A0020_dsc_cmd_mode_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_AA616_P_7_A0020_dsc_cmd_mode_panel.json \
@@ -918,6 +946,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl7.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl7.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl8.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl8.bin \
     vendor/oneplus/fairlady/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl9.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl9.bin \
+    vendor/oneplus/fairlady/proprietary/odm/etc/static_lut_bt2020_to_sRGB_mm.cube:$(TARGET_COPY_OUT_ODM)/etc/static_lut_bt2020_to_sRGB_mm.cube \
     vendor/oneplus/fairlady/proprietary/odm/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_ODM)/etc/usecaseKvManager.xml \
     vendor/oneplus/fairlady/proprietary/odm/etc/wifi/peach/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/peach/bdwlan.elf \
     vendor/oneplus/fairlady/proprietary/odm/etc/wifi/peach/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/peach/regdb.bin \
@@ -1223,7 +1252,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx858.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx858.bin \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin \
-    vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg0.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg0.bin \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg1.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg1.bin \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg2.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg2.bin \
@@ -1260,7 +1288,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/lighthousefront_1.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/lighthousefront_1.pb \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/macanExFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanExFront_4.pb \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/macanFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanFront_4.pb \
+    vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/mariofront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/mariofront_3.pb \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin \
+    vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/redalertfront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/redalertfront_3.pb \
+    vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/starcraftExFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftExFront_4.pb \
+    vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/starcraftFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftFront_4.pb \
+    vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/starcraftrfront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/starcraftrfront_4.pb \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/swangoosefrontmain_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontmain_3.pb \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/swangoosefrontsub_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontsub_4.pb \
     vendor/oneplus/fairlady/proprietary/vendor/lib64/camera/u9bfront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/u9bfront_4.pb \
@@ -1506,6 +1539,7 @@ PRODUCT_PACKAGES += \
     libcolor-default \
     libcom.qti.chinodeutils \
     libdepthcomputation \
+    libdscaalgo \
     libeepromcutter \
     libhcsutils_vendor \
     libhdr10plus \
@@ -1592,12 +1626,14 @@ PRODUCT_PACKAGES += \
     libQnnSystem.AIMotion \
     libQnnHtpV81Skel.signed.aiframe \
     libaiboostubwc_skel \
+    libviltesrubwc_skel \
     libwechatsrubwc_skel \
     libQnnHtpV81Skel.unsigned.aiframe \
     libQnnHtp.aiframe \
     libQnnHtpPrepare.aiframe \
     libQnnHtpV81Stub.aiframe \
     libQnnSystem.aiframe \
+    libaiboost_litert \
     libaiboost_qnn_external_delegate.aiframe \
     libqcom_llm \
     libtransformer_lite \
@@ -1615,6 +1651,7 @@ PRODUCT_PACKAGES += \
     com.oplus.node.sstabphoto \
     com.oplus.node.sstabrealt \
     com.oplus.node.videoainr \
+    com.oplus.node.videodehaze \
     com.oplus.node.videomlft \
     com.oplus.stats.aec \
     com.oplus.stats.af \
@@ -1623,6 +1660,7 @@ PRODUCT_PACKAGES += \
     libcamxoemsatsoftwarefusionwrapper \
     libcamxoemsatwrapper \
     com.oplus.mcx.linearmapper \
+    com.oplus.node.previewdefognode \
     lib2DSlender \
     libAECParamParser \
     libAF \
@@ -1651,6 +1689,7 @@ PRODUCT_PACKAGES += \
     libImageWarpMask \
     libImplicitWatermark \
     libMNN \
+    libMetaSDK \
     libNamaWrapper \
     libODNN \
     libOPAlgoCamAIBeautyBodyDetection \
@@ -1668,6 +1707,7 @@ PRODUCT_PACKAGES += \
     libOPLUSMotionDetection \
     libOplusPDCore \
     libOpo_awb \
+    libPDParamParser \
     libQnnCpu \
     libQnnGpu \
     libQnnHtp \
@@ -1682,6 +1722,8 @@ PRODUCT_PACKAGES += \
     libSuperRaw \
     libUpScale \
     libVideoAIProc \
+    libVideoDehaze \
+    libVideoFaceLUT \
     libVideoMLFT \
     libWaterMark \
     lib_geofencing \
@@ -1695,6 +1737,8 @@ PRODUCT_PACKAGES += \
     libaiboost_sr \
     libaiboost_te \
     libaiboost_ubwc \
+    libaiboost_vilte_qnn_sr \
+    libaiboost_vilte_sr \
     libaiboost_wechat_qnn_sr \
     libaiboost_wechat_sr \
     libaisal \
@@ -1737,6 +1781,7 @@ PRODUCT_PACKAGES += \
     libcam.oplus.3a.v4 \
     libcreateFDCLitecachebin \
     libcreateFDCcachebin \
+    libcreateRSPcachebin \
     libcreatebin \
     libcreatebinForBaseretouch \
     libcreatebinForFaceretouch \
@@ -1760,6 +1805,7 @@ PRODUCT_PACKAGES += \
     libmsnativefilter \
     libmvgcommon \
     libmvgfusion \
+    libocam_hmbird \
     libocce3a \
     libocompression \
     libomp \
@@ -1786,6 +1832,7 @@ PRODUCT_PACKAGES += \
     libtfa98xx \
     libtrace \
     libvega_common \
+    libviltesr_ubwc \
     libwatermark_photo \
     libwechatsr_ubwc \
     libwrapper_te \
@@ -1796,6 +1843,7 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.camera.aon-service-impl \
     vendor.oplus.hardware.camera_rfi-V1-service-impl \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
+    odm_lib_rfsa_adsp_lhdc_enc_v1_0_so \
     odm_lib_rfsa_adsp_libCalculator_skel_so \
     odm_lib_rfsa_adsp_libQnnHtpV81_so \
     odm_lib_rfsa_adsp_libQnnHtpV81Skel_so \

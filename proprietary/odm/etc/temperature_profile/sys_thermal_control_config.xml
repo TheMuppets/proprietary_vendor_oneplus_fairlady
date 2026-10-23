@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <sys_thermal_control_list>
-<version>2026041611</version>
+<version>2026082615</version>
     <filter-name>sys_thermal_control_list</filter-name>
     <featureConfigItem>
         <feature_enable_item booleanVal="true" />
         <feature_safety_test_enable_item booleanVal="true" />
         <feature_safety_optimize_enable_item booleanVal="true" />
         <safety_test_config_item stringVal="01111,10111,11011,11101,11110,00111,01011,01101,01110,10011,10101,10110,11001,11010,11100,11111" />
-        <category_msg_delay_item intVal="5" />
+        <category_msg_delay_item intVal="3" />
         <ota_mode_item intVal="1" />
         <non_big_version_ota_item intVal="1" />
         <non_big_version_ota_period_item intVal="5" />
@@ -23,7 +23,7 @@
         <app_switch_safety_mode_level_item intVal="3" />
         <racing_high_temp_safety_level_item intVal="17" />
         <cpu_strictly_ctrl_delay_item intVal="3" />
-        <max_category_protect_count intVal="15" />
+        <max_category_protect_count intVal="10" />
         <wifihotspot_auto_close_enable_item  booleanVal="false" />
         <wireless_charge_hightemp_battery_item intVal="30" />
     </featureConfigItem>
@@ -47,7 +47,7 @@
         <config name="thermal_gpulevel">
             <level index="0" maxGpuCore="-1" maxGpuFreq="-1" />
             <level index="1" maxGpuCore="-1" maxGpuFreq="826000000" />
-            <level index="2" maxGpuCore="-1" maxGpuFreq="779000000" />
+            <level index="2" maxGpuCore="-1" maxGpuFreq="726000000" />
             <level index="3" maxGpuCore="-1" maxGpuFreq="726000000" />
             <level index="4" maxGpuCore="-1" maxGpuFreq="578000000" />
             <level index="5" maxGpuCore="-1" maxGpuFreq="422000000" />
@@ -103,15 +103,15 @@
                 <gear_config tempGear="8" cpu="6" gpu="-1" restrict="1" charge="2" brightness="12" modem="0" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="0" disTorch="0" fps="0" refreshRate="0" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="5" boostBreak1="10" />
                 <gear_config tempGear="9" cpu="7" gpu="1" restrict="3" charge="2" brightness="4" modem="0" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="0" disTorch="0" fps="0" refreshRate="3" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="5" boostBreak1="10" />
                 <gear_config tempGear="10" cpu="8" gpu="2" restrict="7" charge="2" brightness="6" modem="4" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="2" disTorch="0" fps="0" refreshRate="3" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="11" cpu="9" gpu="3" restrict="6" charge="2" brightness="8" modem="4" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="3" disTorch="0" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="12" cpu="10" gpu="4" restrict="0" charge="2" brightness="11" modem="4" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="4" disTorch="0" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="13" cpu="13" gpu="5" restrict="0" charge="2" brightness="11" modem="4" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="14" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="4" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="15" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="4" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="16" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="4" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="17" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="4" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="18" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="4" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
-                <gear_config tempGear="19" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="4" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="11" cpu="9" gpu="3" restrict="6" charge="2" brightness="8" modem="5" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="3" disTorch="0" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="12" cpu="10" gpu="4" restrict="0" charge="2" brightness="11" modem="6" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="4" disTorch="0" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="13" cpu="13" gpu="5" restrict="0" charge="2" brightness="11" modem="6" disFlashlight="0" stopCameraVideo="0" cameraBrightness="0" disCamera="0" disWifiHotSpot="4" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="14" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="6" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="15" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="6" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="16" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="6" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="17" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="6" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="18" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="6" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
+                <gear_config tempGear="19" cpu="13" gpu="6" restrict="5" charge="2" brightness="11" modem="6" disFlashlight="1" stopCameraVideo="1" cameraBrightness="0" disCamera="1" disWifiHotSpot="1" disTorch="1" fps="0" refreshRate="1" disVideoSR="1" heatoff_policy="0" cpuPower="-1" ipaweight="-1" boostBreak2="-1" boostBreak1="-1" />
             </globalPolicy>
         </globalPolicy>
         <safetyTest>
@@ -128,10 +128,10 @@
                 <gear_config tempGear="3" restrict="2" charge="0" />
                 <gear_config tempGear="6" cpu="7" gpu="5" restrict="2" charge="0" />
                 <gear_config tempGear="8" cpu="7" gpu="5" restrict="2" charge="0"  />
-                <gear_config tempGear="10" cpu="7" gpu="5" restrict="2" charge="0" modem="3" refreshRate="0" boostBreak2="5" boostBreak1="10" />
-                <gear_config tempGear="11" cpu="7" gpu="5" restrict="2" charge="0" modem="3"  refreshRate="0" />
-                <gear_config tempGear="13" cpu="7" restrict="2" charge="0" modem="3"  disWifiHotSpot="0" disTorch="0" refreshRate="0" />
-                <gear_config tempGear="14" charge="0" modem="3" disFlashlight="0" stopCameraVideo="0" disCamera="0" disWifiHotSpot="0" />
+                <gear_config tempGear="10" cpu="7" gpu="5" restrict="2" charge="0" modem="0" refreshRate="0" boostBreak2="5" boostBreak1="10" />
+                <gear_config tempGear="11" cpu="7" gpu="5" restrict="2" charge="0" modem="0"  refreshRate="0" />
+                <gear_config tempGear="13" cpu="7" restrict="2" charge="0" modem="0"  disWifiHotSpot="0" disTorch="0" refreshRate="0" />
+                <gear_config tempGear="14" charge="0" modem="0" disFlashlight="0" stopCameraVideo="0" disCamera="0" disWifiHotSpot="0" />
             </screen_off>
         </screenOff>
         <specific>
@@ -153,12 +153,12 @@
                 <gear_config tempGear="2" />
                 <gear_config tempGear="3" />
                 <gear_config tempGear="4" />
-                <gear_config tempGear="5" modem="1" />
-                <gear_config tempGear="6" modem="1" />
-                <gear_config tempGear="7" modem="2" />
-                <gear_config tempGear="8" modem="2" />
-                <gear_config tempGear="9" modem="4" />
-                <gear_config tempGear="10" modem="4" />
+                <gear_config tempGear="5" />
+                <gear_config tempGear="6" />
+                <gear_config tempGear="7" />
+                <gear_config tempGear="8" />
+                <gear_config tempGear="9" />
+                <gear_config tempGear="10" />
                 <gear_config tempGear="11" />
                 <gear_config tempGear="13" />
                 <gear_config tempGear="14" />
@@ -539,7 +539,7 @@
                 <gear_config tempGear="9" cpu="9" />
                 <gear_config tempGear="10" cpu="10" />
                 <gear_config tempGear="11" cpu="11" disFlashlight="1" stopCameraVideo="1" />
-                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" disWifiHotSpot="1" />
+                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" />
                 <gear_config tempGear="14" />
             </com.zhiliaoapp.musically.go>
             <com.ss.android.ugc.aweme-com.ss.android.ugc.aweme.lite-com.smile.gifmaker-com.ss.android.ugc.live-com.kuaishou.nebula-com.phoenix.read-com.dragon.read-com.hupu.games-com.ss.android.yumme.video>
@@ -553,7 +553,7 @@
                 <gear_config tempGear="9" cpu="9" />
                 <gear_config tempGear="10" cpu="9" boostBreak1="5"/>
                 <gear_config tempGear="11" cpu="11" disFlashlight="1" stopCameraVideo="1" />
-                <gear_config tempGear="13" disFlashlight="1" stopCameraVideo="1" disWifiHotSpot="1" />
+                <gear_config tempGear="13" disFlashlight="1" stopCameraVideo="1" />
                 <gear_config tempGear="14" restrict="0" />
                 <gear_config tempGear="15" />
             </com.ss.android.ugc.aweme-com.ss.android.ugc.aweme.lite-com.smile.gifmaker-com.ss.android.ugc.live-com.kuaishou.nebula-com.phoenix.read-com.dragon.read-com.hupu.games-com.ss.android.yumme.video>
@@ -582,9 +582,9 @@
                 <gear_config tempGear="8" cpu="8"  disVideoSR="1" />
                 <gear_config tempGear="9" cpu="8" charge="2" />
                 <gear_config tempGear="10" charge="2" />
-                <gear_config tempGear="11" cpu="10" modem="6" stopCameraVideo="1" />
-                <gear_config tempGear="13" cpu="10" modem="6" stopCameraVideo="1"  disWifiHotSpot="1" disTorch="0" />
-                <gear_config tempGear="14" modem="6"/>
+                <gear_config tempGear="11" cpu="10" stopCameraVideo="1" />
+                <gear_config tempGear="13" cpu="10" stopCameraVideo="1"  disTorch="0" />
+                <gear_config tempGear="14"/>
             </com.baidu.netdisk-com.xunlei.downloadprovider>
             <com.oplus.launcher-com.android.launcher>
                 <gear_config tempGear="1" />
@@ -641,10 +641,10 @@
                 <gear_config tempGear="8" cpu="6"  />
                 <gear_config tempGear="9" />
                 <gear_config tempGear="10" boostBreak1="5" />
-                <gear_config tempGear="11" cpu="8" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="12" cpu="8" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="13" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="14" modem="6" />
+                <gear_config tempGear="11" cpu="8" stopCameraVideo="1"  />
+                <gear_config tempGear="12" cpu="8" stopCameraVideo="1"  />
+                <gear_config tempGear="13" stopCameraVideo="1"  />
+                <gear_config tempGear="14" />
             </com.tencent.mm-com.coloros.gallery3d-com.tencent.mobileqq-com.duolingo>
             <com.t2ksports.nba2k16android-com.t2ksports.nba2k18android-com.t2ksports.nba2k18and-com.t2ksports.nba2k19and-com.t2ksports.nba2k20and>
                 <gear_config tempGear="2" cpu="-1" charge="11" />
@@ -687,7 +687,7 @@
                 <gear_config tempGear="9" cpu="9" />
                 <gear_config tempGear="10" cpu="10" />
                 <gear_config tempGear="11" cpu="11" disFlashlight="1" stopCameraVideo="1" />
-                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" disWifiHotSpot="1" />
+                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" />
                 <gear_config tempGear="14" />
             </com.tencent.qqlive-com.youku.phone>
             <tv.danmaku.bili>
@@ -702,7 +702,7 @@
                 <gear_config tempGear="9" cpu="9" />
                 <gear_config tempGear="10" cpu="10" />
                 <gear_config tempGear="11" cpu="11" disFlashlight="1" stopCameraVideo="1" />
-                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" disWifiHotSpot="1" />
+                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" />
                 <gear_config tempGear="14" />
             </tv.danmaku.bili>
             <com.tencent.qqsports-com.google.android.youtube-com.netflix.mediaclient-com.amazon.avod.thirdpartyclient>
@@ -716,7 +716,7 @@
                 <gear_config tempGear="9" cpu="9" refreshRate="0" />
                 <gear_config tempGear="10" cpu="10" />
                 <gear_config tempGear="11" cpu="11" disFlashlight="1" stopCameraVideo="1" />
-                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" disWifiHotSpot="1" />
+                <gear_config tempGear="13" cpu="11" disFlashlight="1" stopCameraVideo="1" />
                 <gear_config tempGear="14" />
             </com.tencent.qqsports-com.google.android.youtube-com.netflix.mediaclient-com.amazon.avod.thirdpartyclient>
             <com.tencent.weishi-com.baidu.haokan-com.ss.android.article.video>
@@ -757,10 +757,10 @@
                 <gear_config tempGear="7" cpu="8" restrict="1"  disVideoSR="1" />
                 <gear_config tempGear="8" cpu="8"  disVideoSR="1" />
                 <gear_config tempGear="9" cpu="8" charge="2" />
-                <gear_config tempGear="10" modem="0" charge="2" disWifiHotSpot="0" />
-                <gear_config tempGear="11" cpu="10" modem="3" stopCameraVideo="1"  disWifiHotSpot="0" />
-                <gear_config tempGear="13" modem="3" cpu="10" stopCameraVideo="1"  disWifiHotSpot="0" disTorch="0" />
-                <gear_config tempGear="14" modem="3" />
+                <gear_config tempGear="10" charge="2" />
+                <gear_config tempGear="11" cpu="10" stopCameraVideo="1"  />
+                <gear_config tempGear="13" cpu="10" stopCameraVideo="1"  disTorch="0" />
+                <gear_config tempGear="14" />
             </com.heytap.market-com.oplus.logtrial>
             <com.antutu.ABenchMark-com.antutu.benchmark.full-com.ludashi.benchmark-com.ludashi.benchmark2-com.ludashi.benchmark.play>
                 <gear_config tempGear="3" cpu="-1" charge="7" />
@@ -809,9 +809,9 @@
                 <gear_config tempGear="8" cpu="7" />
                 <gear_config tempGear="9" cpu="8" />
                 <gear_config tempGear="10" cpu="9" />
-                <gear_config tempGear="11" modem="6"/>
-                <gear_config tempGear="13" cpu="10" modem="6" disWifiHotSpot="1" disTorch="0" />
-                <gear_config tempGear="14" modem="6" />
+                <gear_config tempGear="11"/>
+                <gear_config tempGear="13" cpu="10" disTorch="0" />
+                <gear_config tempGear="14" />
             </com.sina.weibo-com.heytap.browser-com.baidu.searchbox-com.tencent.mtt-com.zhihu.android-com.UCMobile-com.huawei.smarthome-com.quark.browser>
             <com.xingin.xhs>
                 <gear_config tempGear="1" />
@@ -821,12 +821,12 @@
                 <gear_config tempGear="5" cpu="5" charge="7" />
                 <gear_config tempGear="6" cpu="5" charge="7" />
                 <gear_config tempGear="7" cpu="6" charge="6" />
-                <gear_config tempGear="8" cpu="7" modem="1"/>
-                <gear_config tempGear="9" cpu="8" modem="2"/>
+                <gear_config tempGear="8" cpu="7"/>
+                <gear_config tempGear="9" cpu="8"/>
                 <gear_config tempGear="10" cpu="9" />
-                <gear_config tempGear="11" modem="6"/>
-                <gear_config tempGear="13" cpu="10" modem="6" disWifiHotSpot="1" disTorch="0" />
-                <gear_config tempGear="14" modem="6" />
+                <gear_config tempGear="11"/>
+                <gear_config tempGear="13" cpu="10" disTorch="0" />
+                <gear_config tempGear="14" />
             </com.xingin.xhs>
             <com.kugou.android-com.netease.cloudmusic>
                 <gear_config tempGear="1" />
@@ -910,10 +910,10 @@
                 <gear_config tempGear="8" cpu="8" charge="2" brightness="3" />
                 <gear_config tempGear="9" cpu="8" />
                 <gear_config tempGear="10" />
-                <gear_config tempGear="11" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="12" cpu="11" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="13" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="14" modem="6" />
+                <gear_config tempGear="11" stopCameraVideo="1"  />
+                <gear_config tempGear="12" cpu="11" stopCameraVideo="1"  />
+                <gear_config tempGear="13" stopCameraVideo="1"  />
+                <gear_config tempGear="14" />
             </com.tencent.mm_scene_103-com.tencent.mobileqq_scene_103-com.whatsapp_scene_103-com.tencent.mm_scene_101-com.tencent.mobileqq_scene_101>
             <com.tencent.mm_scene_105-com.ss.android.ugc.aweme_scene_105-com.smile.gifmaker_scene_105-com.facebook.katana_scene_105-com.ss.android.ugc.aweme_scene_103-com.smile.gifmaker_scene_103>
                 <gear_config tempGear="2" cpu="1" charge="8" />
@@ -957,10 +957,10 @@
                 <gear_config tempGear="8" cpu="7"  />
                 <gear_config tempGear="9" />
                 <gear_config tempGear="10"/>
-                <gear_config tempGear="11" cpu="8" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="12" cpu="8" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="13" modem="6" stopCameraVideo="1"  />
-                <gear_config tempGear="14" modem="6" />
+                <gear_config tempGear="11" cpu="8" stopCameraVideo="1"  />
+                <gear_config tempGear="12" cpu="8" stopCameraVideo="1"  />
+                <gear_config tempGear="13" stopCameraVideo="1"  />
+                <gear_config tempGear="14" />
             </com.tencent.mm_scene_302>
             <com.coloros.backuprestore_scene_150>
                 <gear_config tempGear="0" cpu="12" gpu="6" restrict="1" brightness="0" charge="2" modem="0" disWifiHotSpot="0" />
@@ -1341,13 +1341,13 @@
                 <gear_config tempGear="5" cpu="6" brightness="1" charge="4" speedChargeAdd="0" />
                 <gear_config tempGear="6" cpu="6" brightness="2" charge="2" speedChargeAdd="0" />
                 <gear_config tempGear="7" cpu="7" brightness="3" charge="2" speedChargeAdd="0" />
-                <gear_config tempGear="8" cpu="8" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" modem="1" />
-                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" modem="2" />
-                <gear_config tempGear="10" cpu="9" gpu="3" charge="1" refreshRate="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="11" cpu="10" gpu="4" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="13" charge="1" disVideoSR="1" modem="6" />
-                <gear_config tempGear="14" charge="1" disVideoSR="1" modem="6" />
+                <gear_config tempGear="8" cpu="8" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" />
+                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" />
+                <gear_config tempGear="10" cpu="9" gpu="3" charge="1" refreshRate="1" disVideoSR="1" />
+                <gear_config tempGear="11" cpu="10" gpu="4" charge="1" disVideoSR="1" />
+                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" />
+                <gear_config tempGear="13" charge="1" disVideoSR="1" />
+                <gear_config tempGear="14" charge="1" disVideoSR="1" />
             </float_window_scene_103-float_window_scene_104-float_window_scene_105-float_window_scene_16>
             <category_4_fw_common-category_4_fw_scene_101-category_4_fw_scene_102>
                 <gear_config tempGear="0" />
@@ -1409,13 +1409,13 @@
                 <gear_config tempGear="5" cpu="6" brightness="1" charge="4" speedChargeAdd="0" />
                 <gear_config tempGear="6" cpu="7" brightness="2" charge="2" speedChargeAdd="0" />
                 <gear_config tempGear="7" cpu="8" brightness="3" charge="2" speedChargeAdd="0" />
-                <gear_config tempGear="8" cpu="9" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" modem="1" />
-                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" modem="2" />
-                <gear_config tempGear="10" cpu="10" gpu="3" charge="1" refreshRate="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="11" cpu="11" gpu="4" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="13" charge="1" disVideoSR="1" modem="6" />
-                <gear_config tempGear="14" charge="1" disVideoSR="1" modem="6" />
+                <gear_config tempGear="8" cpu="9" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" />
+                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" />
+                <gear_config tempGear="10" cpu="10" gpu="3" charge="1" refreshRate="1" disVideoSR="1" />
+                <gear_config tempGear="11" cpu="11" gpu="4" charge="1" disVideoSR="1" />
+                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" />
+                <gear_config tempGear="13" charge="1" disVideoSR="1" />
+                <gear_config tempGear="14" charge="1" disVideoSR="1" />
             </category_16_fw_scene_103-category_16_fw_scene_104-category_16_fw_scene_105-category_16_fw_scene_16>
             <category_5_fw_common-category_5_fw_scene_101-category_5_fw_scene_102>
                 <gear_config tempGear="0" charge="12" speedChargeAdd="0" />
@@ -1443,13 +1443,13 @@
                 <gear_config tempGear="5" cpu="6" brightness="1" charge="4" speedChargeAdd="0" />
                 <gear_config tempGear="6" cpu="6" brightness="2" charge="2" speedChargeAdd="0" />
                 <gear_config tempGear="7" cpu="8" brightness="3" charge="2" speedChargeAdd="0" />
-                <gear_config tempGear="8" cpu="9" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" modem="1" />
-                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" modem="2" />
-                <gear_config tempGear="10" cpu="10" gpu="3" charge="1" refreshRate="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="11" cpu="11" gpu="4" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="13" charge="1" disVideoSR="1" modem="6" />
-                <gear_config tempGear="14" charge="1" disVideoSR="1" modem="6" />
+                <gear_config tempGear="8" cpu="9" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" />
+                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" />
+                <gear_config tempGear="10" cpu="10" gpu="3" charge="1" refreshRate="1" disVideoSR="1" />
+                <gear_config tempGear="11" cpu="11" gpu="4" charge="1" disVideoSR="1" />
+                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" />
+                <gear_config tempGear="13" charge="1" disVideoSR="1" />
+                <gear_config tempGear="14" charge="1" disVideoSR="1" />
             </category_5_fw_scene_103-category_5_fw_scene_104-category_5_fw_scene_105-category_5_fw_scene_16>
             <category_12_fw_common-category_12_fw_scene_101-category_12_fw_scene_102>
                 <gear_config tempGear="0" charge="12" speedChargeAdd="0" />
@@ -1477,13 +1477,13 @@
                 <gear_config tempGear="5" cpu="6" brightness="1" charge="3" speedChargeAdd="0" />
                 <gear_config tempGear="6" cpu="6" brightness="2" charge="2" speedChargeAdd="0" />
                 <gear_config tempGear="7" cpu="8" brightness="3" charge="2" speedChargeAdd="0" />
-                <gear_config tempGear="8" cpu="9" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" modem="1" />
-                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" modem="2" />
-                <gear_config tempGear="10" cpu="10" gpu="3" charge="1" refreshRate="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="11" cpu="11" gpu="4" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="13" charge="1" disVideoSR="1" modem="6" />
-                <gear_config tempGear="14" charge="1" disVideoSR="1" modem="6" />
+                <gear_config tempGear="8" cpu="9" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" />
+                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" />
+                <gear_config tempGear="10" cpu="10" gpu="3" charge="1" refreshRate="1" disVideoSR="1" />
+                <gear_config tempGear="11" cpu="11" gpu="4" charge="1" disVideoSR="1" />
+                <gear_config tempGear="12" cpu="11" gpu="5" charge="1" disVideoSR="1" />
+                <gear_config tempGear="13" charge="1" disVideoSR="1" />
+                <gear_config tempGear="14" charge="1" disVideoSR="1" />
             </category_12_fw_scene_103-category_12_fw_scene_104-category_12_fw_scene_105-category_12_fw_scene_16>
             <category_7_fw_common-category_7_fw_scene_101-category_7_fw_scene_102>
                 <gear_config tempGear="0" charge="12" speedChargeAdd="0" />
@@ -1511,13 +1511,13 @@
                 <gear_config tempGear="5" cpu="6" brightness="1" charge="3" speedChargeAdd="0" />
                 <gear_config tempGear="6" cpu="6" brightness="2" charge="2" speedChargeAdd="0" />
                 <gear_config tempGear="7" cpu="7" brightness="3" charge="2" speedChargeAdd="0" />
-                <gear_config tempGear="8" cpu="8" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" modem="1" />
-                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" modem="2" />
-                <gear_config tempGear="10" cpu="9" gpu="3" charge="1" refreshRate="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="11" cpu="9" gpu="4" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="12" cpu="9" gpu="5" charge="1" disVideoSR="1" modem="5" />
-                <gear_config tempGear="13" charge="1" disVideoSR="1" modem="6" />
-                <gear_config tempGear="14" charge="1" disVideoSR="1" modem="6" />
+                <gear_config tempGear="8" cpu="8" brightness="3" charge="2" speedChargeAdd="0" disVideoSR="1" />
+                <gear_config tempGear="9" cpu="9" charge="1" disVideoSR="1" boostBreak2="-1" />
+                <gear_config tempGear="10" cpu="9" gpu="3" charge="1" refreshRate="1" disVideoSR="1" />
+                <gear_config tempGear="11" cpu="9" gpu="4" charge="1" disVideoSR="1" />
+                <gear_config tempGear="12" cpu="9" gpu="5" charge="1" disVideoSR="1" />
+                <gear_config tempGear="13" charge="1" disVideoSR="1" />
+                <gear_config tempGear="14" charge="1" disVideoSR="1" />
             </category_7_fw_scene_103-category_7_fw_scene_104-category_7_fw_scene_105-category_7_fw_scene_16>
         </complexscene>
     </thermalPolicyConfigItem>
