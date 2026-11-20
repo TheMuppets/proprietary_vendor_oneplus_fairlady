@@ -1633,6 +1633,7 @@ PRODUCT_PACKAGES += \
     libcamxoemsatwrapper \
     com.oplus.mcx.linearmapper \
     com.oplus.node.previewdefognode \
+    camera.oemlayer.v2 \
     lib2DSlender \
     libAECParamParser \
     libAF \
